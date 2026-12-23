@@ -2,8 +2,15 @@
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-DATA_PATH = ROOT / "data" / "restaurant_dataset.xlsx"
-PROCESSED_PATH = ROOT / "data" / "restaurants_clean.csv"
+DATA_DIR = ROOT / "data"
+DATASETS_DIR = DATA_DIR / "datasets"
+DATABASE_DIR = DATA_DIR / "database"
+RESULTS_DIR = DATA_DIR / "results"
+ASSETS_DIR = ROOT / "assets"
+
+DATA_PATH = DATASETS_DIR / "restaurant_dataset.xlsx"
+PROCESSED_PATH = DATASETS_DIR / "restaurants_clean.csv"
+DB_PATH = DATABASE_DIR / "hitharmony.db"
 
 # Your column name (lower-cased, letters/digits only) -> standard name used in the code.
 # If your Excel headers differ, add them to the alias lists.

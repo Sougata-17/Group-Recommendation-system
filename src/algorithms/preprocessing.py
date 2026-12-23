@@ -5,8 +5,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-from .config import (COLUMN_ALIASES, DATA_PATH, PRICE_MAP, PROCESSED_PATH,
-                     REQUIRED_COLUMNS, TRUE_VALUES)
+from ..config import (COLUMN_ALIASES, DATA_PATH, PRICE_MAP, PROCESSED_PATH,
+                      REQUIRED_COLUMNS, TRUE_VALUES)
 
 
 def _norm(text):

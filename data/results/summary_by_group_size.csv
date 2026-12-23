@@ -1,0 +1,36 @@
+group_size,strategy,avg_satisfaction,min_satisfaction,fairness,jain,pct_satisfied
+2,Average (no fairness),0.813,0.741,0.857,0.989,0.77
+2,Average + fairness,0.808,0.756,0.894,0.994,0.855
+2,Borda + fairness,0.799,0.752,0.905,0.994,0.805
+2,Least Misery + fairness,0.772,0.753,0.964,0.999,0.745
+2,Most Pleasure + fairness,0.812,0.734,0.843,0.987,0.75
+2,Random,0.65,0.595,0.892,0.989,0.21
+2,Top rated,0.655,0.592,0.874,0.986,0.335
+3,Average (no fairness),0.792,0.68,0.796,0.986,0.707
+3,Average + fairness,0.786,0.696,0.835,0.99,0.73
+3,Borda + fairness,0.777,0.695,0.846,0.991,0.7
+3,Least Misery + fairness,0.731,0.697,0.931,0.997,0.52
+3,Most Pleasure + fairness,0.777,0.679,0.78,0.982,0.607
+3,Random,0.627,0.559,0.851,0.986,0.173
+3,Top rated,0.638,0.551,0.817,0.983,0.287
+4,Average (no fairness),0.775,0.655,0.771,0.984,0.615
+4,Average + fairness,0.77,0.665,0.8,0.987,0.625
+4,Borda + fairness,0.764,0.664,0.805,0.988,0.605
+4,Least Misery + fairness,0.69,0.662,0.933,0.998,0.268
+4,Most Pleasure + fairness,0.755,0.65,0.745,0.98,0.495
+4,Random,0.644,0.559,0.818,0.986,0.218
+4,Top rated,0.644,0.539,0.771,0.978,0.31
+5,Average (no fairness),0.764,0.646,0.76,0.983,0.588
+5,Average + fairness,0.757,0.657,0.797,0.986,0.574
+5,Borda + fairness,0.748,0.658,0.801,0.987,0.534
+5,Least Misery + fairness,0.687,0.656,0.929,0.998,0.246
+5,Most Pleasure + fairness,0.744,0.649,0.742,0.981,0.46
+5,Random,0.63,0.536,0.779,0.982,0.19
+5,Top rated,0.635,0.524,0.759,0.979,0.294
+6,Average (no fairness),0.756,0.636,0.751,0.983,0.55
+6,Average + fairness,0.751,0.644,0.781,0.986,0.545
+6,Borda + fairness,0.745,0.643,0.784,0.986,0.533
+6,Least Misery + fairness,0.672,0.644,0.928,0.998,0.168
+6,Most Pleasure + fairness,0.735,0.639,0.73,0.981,0.405
+6,Random,0.639,0.538,0.763,0.982,0.225
+6,Top rated,0.642,0.521,0.728,0.977,0.313

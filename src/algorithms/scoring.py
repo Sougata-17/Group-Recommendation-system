@@ -1,7 +1,7 @@
 """Individual scoring: how suitable is each restaurant for ONE user (scale 1-5)."""
 import pandas as pd
 
-from .config import WEIGHTS
+from ..config import WEIGHTS
 from .matching import distance_km
 
 

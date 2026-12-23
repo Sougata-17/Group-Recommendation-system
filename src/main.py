@@ -1,4 +1,4 @@
-"""HITHarmony API.   Run from the project root:   uvicorn BACKEND.main:app --reload
+"""HITHarmony API.   Run from the project root:   uvicorn src.main:app --reload
 Interactive docs:  http://127.0.0.1:8000/docs
 """
 import sqlite3
@@ -7,7 +7,7 @@ from contextlib import asynccontextmanager
 from fastapi import Depends, FastAPI, HTTPException, Request
 from fastapi.middleware.cors import CORSMiddleware
 
-from ML.preprocessing import load_restaurants
+from .algorithms.preprocessing import load_restaurants
 
 from . import database as db
 from .schemas import (GroupCreate, GroupRecommendRequest, RecommendRequest, RecommendResponse)

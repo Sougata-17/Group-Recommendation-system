@@ -1,12 +1,19 @@
 """Evaluation: simulate many random groups and compare recommendation strategies.
 
 Run from the project root:
-    python -m ML.evaluate                 # 100 groups per group size
-    python -m ML.evaluate --groups 300    # more groups, smoother results
+    python evaluation/evaluate.py                 # 100 groups per group size
+    python evaluation/evaluate.py --groups 300    # more groups, smoother results
+    (or: python -m evaluation.evaluate)
 
-Outputs go to  evaluation/results/  (CSV tables + PNG graphs).
+CSV outputs go to  data/results/  and PNG graphs go to  assets/.
 """
 import argparse
+from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
 import matplotlib
 matplotlib.use("Agg")                     # save images without opening a window
@@ -14,13 +21,12 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-from .config import ALPHA, ROOT, TOP_K
-from .matching import apply_hard_constraints
-from .preprocessing import load_restaurants
-from .ranker import final_scores
-from .scoring import score_matrix
+from src.config import ALPHA, ASSETS_DIR, RESULTS_DIR, TOP_K
+from src.algorithms.matching import apply_hard_constraints
+from src.algorithms.preprocessing import load_restaurants
+from src.algorithms.ranker import final_scores
+from src.algorithms.scoring import score_matrix
 
-RESULTS_DIR = ROOT / "evaluation" / "results"
 GROUP_SIZES = [2, 3, 4, 5, 6]
 SATISFIED_AT = 0.70                       # a member counts as "satisfied" at 70% (3.5 / 5)
 
@@ -160,6 +166,7 @@ def main():
         print(f"Skipped {skipped} groups (hard constraints left too few restaurants).")
 
     RESULTS_DIR.mkdir(parents=True, exist_ok=True)
+    ASSETS_DIR.mkdir(parents=True, exist_ok=True)
     metric_cols = ["avg_satisfaction", "min_satisfaction", "fairness", "jain", "pct_satisfied"]
 
     overall = raw.groupby("strategy")[metric_cols].mean().loc[order]
@@ -168,12 +175,13 @@ def main():
     raw.to_csv(RESULTS_DIR / "raw_results.csv", index=False)
     overall.round(3).to_csv(RESULTS_DIR / "summary_overall.csv")
     by_size.to_csv(RESULTS_DIR / "summary_by_group_size.csv")
-    plot_overall(overall, order, RESULTS_DIR / "strategy_comparison.png")
-    plot_by_size(raw, order, RESULTS_DIR / "group_size_effect.png")
+    plot_overall(overall, order, ASSETS_DIR / "strategy_comparison.png")
+    plot_by_size(raw, order, ASSETS_DIR / "group_size_effect.png")
 
     print("\nOverall (mean over all groups):\n")
     print(overall.round(3))
-    print(f"\nSaved tables and graphs to: {RESULTS_DIR}")
+    print(f"\nSaved tables to: {RESULTS_DIR}")
+    print(f"Saved graphs to: {ASSETS_DIR}")
 
 
 if __name__ == "__main__":
