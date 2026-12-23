@@ -1,0 +1,201 @@
+restaurant_id,name,cuisine,price_level,rating,num_reviews,lat,lon,vegetarian,vegan,ambience,meal_type,delivery,parking,opening_hours,location,cuisine_set,popularity
+RST0001,Basil Canteen Baner,continental,3,4.3,346,18.51569,73.77007,False,False,lively,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,continental,0.4633218983108982
+RST0002,Coastal Lounge Madhapur,mexican,2,4.2,2116,17.34496,78.45253,True,False,outdoor seating,all day,True,True,10:00 am - 10:30 pm,,mexican,0.8331176825733592
+RST0003,Copper Lounge Indiranagar,desserts,2,3.4,1456,12.95787,77.61633,False,False,family friendly,dinner,True,False,05:00 pm - 12:00 am,,desserts,0.7567181341682092
+RST0004,Spice Verandah Baner,north indian,3,4.2,901,18.47127,73.83149,True,False,cozy,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,north indian,0.6586637266893417
+RST0005,Spice Garden Koregaon Park,cafe,3,3.6,2099,18.48738,73.90052,False,False,casual dining,"lunch, dinner",False,False,11:30 am - 11:30 pm,,cafe,0.8314689971294463
+RST0006,Spice Table Banjara Hills,mexican,2,3.9,1337,17.28811,78.50312,False,False,casual dining,"breakfast, brunch, lunch",False,False,07:30 am - 07:00 pm,,mexican,0.739295336066673
+RST0007,Copper Courtyard Viman Nagar,north indian,3,3.7,4146,18.5222,73.88945,True,False,cozy,"breakfast, brunch, lunch",False,True,07:30 am - 07:00 pm,,north indian,0.9706099497882382
+RST0008,Spice Canteen Connaught Place,biryani,2,4.2,1759,28.5723,77.25829,False,False,cozy,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,biryani,0.7953522432846055
+RST0009,Copper Courtyard Ballygunge,desserts,3,4.7,1565,22.68153,88.34369,True,True,family friendly,all day,False,True,10:00 am - 10:30 pm,,desserts,0.7714706740102424
+RST0010,Urban Verandah Viman Nagar,south indian,1,4.3,1923,18.43529,73.93985,True,False,rooftop,"lunch, dinner",True,False,11:30 am - 11:30 pm,,south indian,0.8135702765696545
+RST0011,Maple Verandah Indiranagar,desserts,2,3.6,3691,12.9176,77.6493,True,False,rooftop,"breakfast, brunch, lunch",True,True,07:30 am - 07:00 pm,,desserts,0.9468454165051314
+RST0012,Amber Verandah Baner,mexican,2,4.0,4184,18.45643,73.92516,False,False,family friendly,"lunch, dinner",True,False,11:30 am - 11:30 pm,,mexican,0.9724751586798804
+RST0013,Lotus Verandah Gachibowli,japanese,3,4.3,4313,17.2927,78.47167,False,False,lively,all day,True,False,10:00 am - 10:30 pm,,japanese,0.9786830680191807
+RST0014,Amber Verandah Saket,mexican,2,4.6,543,28.58035,77.17908,True,False,lively,"breakfast, lunch, dinner",False,True,08:00 am - 11:00 pm,,mexican,0.5552630777891365
+RST0015,Basil Pantry Satellite,mexican,2,4.2,4128,22.94257,72.66558,True,True,cozy,dinner,True,False,05:00 pm - 12:00 am,,mexican,0.9697204561659549
+RST0016,Velvet Lounge C Scheme,biryani,1,4.8,1665,26.87239,75.7303,False,False,quick service,all day,True,True,10:00 am - 10:30 pm,,biryani,0.7841284504906197
+RST0017,Maple Kitchen Satellite,biryani,2,4.6,2728,23.12964,72.52041,False,False,cafe,"breakfast, brunch, lunch",True,True,07:30 am - 07:00 pm,,biryani,0.8850434741509046
+RST0018,Spice Social Bodakdev,south indian,2,4.3,2025,23.08769,72.59739,True,False,family friendly,dinner,True,True,05:00 pm - 12:00 am,,south indian,0.8241333370441857
+RST0019,Amber Bistro Vaishali Nagar,continental,1,3.5,4083,26.99524,75.68373,True,True,cozy,"breakfast, lunch, dinner",True,True,08:00 am - 11:00 pm,,continental,0.9674796454765311
+RST0020,Copper Verandah Navrangpura,mexican,2,4.5,4530,23.0374,72.66184,False,False,rooftop,"breakfast, lunch, dinner",True,False,08:00 am - 11:00 pm,,mexican,0.9887185719129247
+RST0021,Curry Garden Madhapur,chinese,2,4.0,437,17.34744,78.57958,False,False,family friendly,dinner,True,False,05:00 pm - 12:00 am,,chinese,0.5109451097265365
+RST0022,Coastal Pantry Jayanagar,biryani,3,3.8,120,13.03181,77.50886,False,False,outdoor seating,"breakfast, lunch, dinner",False,True,08:00 am - 11:00 pm,,biryani,0.24789060563073576
+RST0023,Velvet Harbor Mansarovar,south indian,3,4.8,4136,26.98946,75.76593,True,False,fine dining,"breakfast, lunch, dinner",False,True,08:00 am - 11:00 pm,,south indian,0.970116264425155
+RST0024,Lotus Junction Candolim,mexican,2,3.5,4390,15.27901,74.21638,False,False,fine dining,"breakfast, brunch, lunch",True,True,07:30 am - 07:00 pm,,mexican,0.9823006918633596
+RST0025,Spice Lounge Adyar,continental,3,3.7,898,13.07747,80.32723,True,True,rooftop,"breakfast, lunch, dinner",True,False,08:00 am - 11:00 pm,,continental,0.6579824899302362
+RST0026,Urban Terrace Ballygunge,south indian,3,3.8,4207,22.6069,88.30513,False,False,quick service,all day,True,True,10:00 am - 10:30 pm,,south indian,0.9735958908301354
+RST0027,Royal Table Ballygunge,south indian,3,4.4,2485,22.50286,88.42056,False,False,cafe,"breakfast, brunch, lunch",False,True,07:30 am - 07:00 pm,,south indian,0.8659732102101387
+RST0028,Maple Bistro Panaji,mexican,3,4.8,134,15.2382,74.10252,True,False,outdoor seating,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,mexican,0.270278420891177
+RST0029,Copper Table Velachery,chinese,2,3.4,4769,13.01352,80.36986,False,False,quick service,"breakfast, lunch, dinner",False,True,08:00 am - 11:00 pm,,chinese,0.9992298131080783
+RST0030,Saffron Junction Baner,mexican,2,4.5,3676,18.53012,73.84798,True,False,cafe,all day,False,False,10:00 am - 10:30 pm,,mexican,0.9460129372250782
+RST0031,Urban Social Connaught Place,japanese,3,4.4,729,28.60579,77.24018,True,True,outdoor seating,dinner,True,True,05:00 pm - 12:00 am,,japanese,0.6154009697014537
+RST0032,Velvet Junction Ballygunge,biryani,2,4.0,484,22.63341,88.27182,True,True,cozy,all day,True,False,10:00 am - 10:30 pm,,biryani,0.5317881984076305
+RST0033,Curry Bistro Whitefield,chinese,2,4.3,2211,13.06857,77.60178,False,False,lively,all day,True,False,10:00 am - 10:30 pm,,chinese,0.842093952029058
+RST0034,Basil House New Town,north indian,2,4.4,1162,22.47884,88.41133,False,False,quick service,dinner,True,True,05:00 pm - 12:00 am,,north indian,0.7106321293110279
+RST0035,Coastal Pantry Velachery,italian,2,3.8,3806,13.18063,80.16894,True,True,cozy,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,italian,0.9531175987063453
+RST0036,Basil Lounge Mansarovar,japanese,2,3.8,1642,26.96256,75.77253,False,False,fine dining,"breakfast, lunch, dinner",True,True,08:00 am - 11:00 pm,,japanese,0.7812857690531546
+RST0037,Mint Bistro Bodakdev,south indian,2,4.1,861,23.11641,72.66225,True,False,romantic,all day,True,True,10:00 am - 10:30 pm,,south indian,0.6493884687865537
+RST0038,Royal Verandah Gachibowli,desserts,3,3.4,1310,17.42636,78.51798,True,True,cafe,"breakfast, brunch, lunch",True,True,07:30 am - 07:00 pm,,desserts,0.7351267672406092
+RST0039,Velvet Grill Saket,continental,2,4.0,4787,28.62775,77.16405,False,False,outdoor seating,"breakfast, lunch, dinner",False,False,08:00 am - 11:00 pm,,continental,1.0
+RST0040,Maple Pantry T Nagar,japanese,3,3.6,4717,13.10181,80.20316,False,False,romantic,dinner,True,False,05:00 pm - 12:00 am,,japanese,0.9969883936046097
+RST0041,Amber Social Baner,mexican,1,3.7,2724,18.51319,73.76559,True,False,casual dining,all day,False,False,10:00 am - 10:30 pm,,mexican,0.8847435336819246
+RST0042,Saffron Social Candolim,continental,2,3.9,885,15.33073,74.17571,False,False,cafe,"breakfast, lunch, dinner",True,False,08:00 am - 11:00 pm,,continental,0.6550039533299596
+RST0043,Urban Kitchen Hauz Khas,continental,2,3.6,2028,28.52518,77.20292,False,False,cafe,all day,False,False,10:00 am - 10:30 pm,,continental,0.8244359033801242
+RST0044,Amber Lounge Powai,south indian,3,4.5,494,19.00298,72.93569,True,False,romantic,dinner,True,True,05:00 pm - 12:00 am,,south indian,0.5359614938301248
+RST0045,Mint Garden Koregaon Park,cafe,2,4.1,1501,18.49075,73.91625,True,False,romantic,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,cafe,0.7629381453231052
+RST0046,Urban Courtyard Saket,cafe,3,4.9,4705,28.61211,77.13813,True,True,quick service,"breakfast, lunch, dinner",True,True,08:00 am - 11:00 pm,,cafe,0.9964676351447249
+RST0047,Urban Terrace Adyar,mexican,2,4.6,4131,13.08182,80.3564,False,False,cafe,all day,True,False,10:00 am - 10:30 pm,,mexican,0.969868974059953
+RST0048,Amber Garden Bandra,japanese,2,4.0,1768,19.10606,72.85361,False,False,quick service,"lunch, dinner",False,True,11:30 am - 11:30 pm,,japanese,0.7963952375563544
+RST0049,Saffron Bistro Navrangpura,chinese,2,4.3,2743,23.0803,72.67912,False,False,casual dining,"breakfast, lunch, dinner",True,True,08:00 am - 11:00 pm,,chinese,0.8861643487538656
+RST0050,Royal Lounge Colaba,biryani,1,4.3,3416,19.03594,72.81776,False,False,outdoor seating,dinner,False,False,05:00 pm - 12:00 am,,biryani,0.9310172329791837
+RST0051,Coastal Garden Velachery,cafe,2,4.0,2408,13.06136,80.31218,True,False,cafe,"lunch, dinner",False,False,11:30 am - 11:30 pm,,cafe,0.8595394631236142
+RST0052,Lotus Bistro Park Street,continental,1,4.9,2084,22.64708,88.43289,False,False,cozy,all day,True,True,10:00 am - 10:30 pm,,continental,0.8300031530167543
+RST0053,Mint Canteen Salt Lake,japanese,2,4.6,514,22.51262,88.41065,False,False,family friendly,all day,True,False,10:00 am - 10:30 pm,,japanese,0.5440609437991394
+RST0054,Cedar Social Vastrapur,chinese,2,3.9,2494,22.91624,72.67623,False,False,family friendly,"lunch, dinner",True,True,11:30 am - 11:30 pm,,chinese,0.8667121627920942
+RST0055,Olive Courtyard Ballygunge,north indian,3,4.2,1969,22.58628,88.36187,False,False,outdoor seating,"lunch, dinner",True,False,11:30 am - 11:30 pm,,north indian,0.8184016679257506
+RST0056,Cedar Garden Vasco,south indian,2,4.3,2592,15.23053,74.06835,True,False,lively,all day,True,True,10:00 am - 10:30 pm,,south indian,0.8745902868979398
+RST0057,Mint Courtyard Baga,desserts,3,3.8,470,15.19417,74.06886,True,True,fine dining,dinner,True,False,05:00 pm - 12:00 am,,desserts,0.525798688016229
+RST0058,Olive Kitchen Colaba,japanese,2,4.6,3107,19.02572,72.9082,True,True,fine dining,"breakfast, brunch, lunch",False,False,07:30 am - 07:00 pm,,japanese,0.9116354796232184
+RST0059,Cedar Harbor Candolim,chinese,1,4.3,2776,15.38816,74.04376,True,False,lively,"lunch, dinner",True,True,11:30 am - 11:30 pm,,chinese,0.8886088569367345
+RST0060,Lotus Courtyard New Town,continental,2,3.9,373,22.50582,88.37437,True,False,cafe,"breakfast, lunch, dinner",True,True,08:00 am - 11:00 pm,,continental,0.4786441208154742
+RST0061,Saffron Courtyard Vasco,japanese,2,4.6,2300,15.2525,74.12612,True,False,lively,all day,True,True,10:00 am - 10:30 pm,,japanese,0.8501601915467024
+RST0062,Spice Canteen Jayanagar,japanese,3,4.2,1390,13.03935,77.60927,False,False,romantic,"breakfast, brunch, lunch",True,True,07:30 am - 07:00 pm,,japanese,0.7472389307296977
+RST0063,Royal Kitchen Bodakdev,biryani,3,4.7,4610,23.01054,72.56868,False,False,cozy,all day,True,True,10:00 am - 10:30 pm,,biryani,0.9922974753982737
+RST0064,Olive Pantry Kothrud,mexican,1,4.5,3576,18.52163,73.87374,True,False,cozy,dinner,True,True,05:00 pm - 12:00 am,,mexican,0.9403747422170501
+RST0065,Copper Bistro Jayanagar,desserts,2,3.9,1337,12.96383,77.58883,True,True,quick service,"breakfast, lunch, dinner",True,False,08:00 am - 11:00 pm,,desserts,0.739295336066673
+RST0066,Urban Bistro Navrangpura,south indian,3,3.5,1070,22.99154,72.58887,False,False,casual dining,dinner,True,True,05:00 pm - 12:00 am,,south indian,0.6937805549325577
+RST0067,Mint Garden Banjara Hills,italian,2,3.6,3598,17.46801,78.4553,False,False,cozy,all day,True,False,10:00 am - 10:30 pm,,italian,0.9416285522537667
+RST0068,Maple Harbor Indiranagar,cafe,2,4.3,3085,12.97106,77.53087,False,False,quick service,dinner,True,True,05:00 pm - 12:00 am,,cafe,0.9101828883300047
+RST0069,Basil Canteen Jayanagar,biryani,2,4.6,1517,12.98029,77.69848,False,False,fine dining,"breakfast, lunch, dinner",False,False,08:00 am - 11:00 pm,,biryani,0.765104887482749
+RST0070,Velvet Grill Indiranagar,continental,3,3.4,4238,13.07632,77.58792,False,False,casual dining,dinner,True,True,05:00 pm - 12:00 am,,continental,0.9750967891796487
+RST0071,Olive Social Adyar,mexican,2,4.3,1180,13.02676,80.17944,True,False,cozy,all day,False,True,10:00 am - 10:30 pm,,mexican,0.7137727361012598
+RST0072,Mint Garden Connaught Place,desserts,2,4.4,4718,28.52665,77.11345,True,True,family friendly,"breakfast, lunch, dinner",True,False,08:00 am - 11:00 pm,,desserts,0.997031730338493
+RST0073,Amber Garden Colaba,mexican,2,4.1,1855,18.98343,72.82131,True,False,family friendly,"lunch, dinner",False,False,11:30 am - 11:30 pm,,mexican,0.8062123728830133
+RST0074,Curry Garden Park Street,south indian,2,4.7,4605,22.67523,88.41459,True,True,cafe,dinner,True,False,05:00 pm - 12:00 am,,south indian,0.9920756196988892
+RST0075,Urban Lounge C Scheme,biryani,1,4.2,2583,26.83893,75.81724,False,False,rooftop,all day,True,True,10:00 am - 10:30 pm,,biryani,0.8738793109440746
+RST0076,Velvet Grill Kothrud,cafe,3,4.6,2126,18.62894,73.84669,True,False,cafe,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,cafe,0.8340813242156657
+RST0077,Velvet Table Nungambakkam,cafe,2,3.8,1564,13.05117,80.37748,True,False,family friendly,all day,True,True,10:00 am - 10:30 pm,,cafe,0.7713400547927292
+RST0078,Amber Terrace Salt Lake,south indian,3,3.6,3887,22.54452,88.3051,True,False,cozy,dinner,True,False,05:00 pm - 12:00 am,,south indian,0.9574226919922896
+RST0079,Curry Bistro Jayanagar,japanese,2,3.4,362,13.01057,77.58735,False,False,rooftop,all day,True,False,10:00 am - 10:30 pm,,japanese,0.47253965621244554
+RST0080,Basil Social Baga,continental,2,4.3,1805,15.35229,74.07734,False,False,outdoor seating,dinner,True,False,05:00 pm - 12:00 am,,continental,0.8006280723242625
+RST0081,Copper Junction Andheri,biryani,1,4.5,3141,19.00534,72.91876,True,False,quick service,"lunch, dinner",True,True,11:30 am - 11:30 pm,,biryani,0.9138602916034595
+RST0082,Coastal Pantry Koramangala,continental,2,4.8,380,12.87575,77.50847,False,False,outdoor seating,"lunch, dinner",True,False,11:30 am - 11:30 pm,,continental,0.48243599277102756
+RST0083,Urban Harbor Rajouri Garden,north indian,2,4.3,2825,28.55696,77.2124,False,False,quick service,all day,True,True,10:00 am - 10:30 pm,,north indian,0.892185508721519
+RST0084,Copper Pantry Malviya Nagar,north indian,2,3.8,2401,26.94239,75.77596,True,False,romantic,dinner,False,False,05:00 pm - 12:00 am,,north indian,0.858944413588572
+RST0085,Coastal Canteen Bandra,chinese,2,4.6,154,19.09183,72.78755,False,False,family friendly,"breakfast, lunch, dinner",True,False,08:00 am - 11:00 pm,,chinese,0.2985280069347509
+RST0086,Basil Lounge Banjara Hills,continental,3,4.0,4177,17.29227,78.44875,False,False,romantic,dinner,True,False,05:00 pm - 12:00 am,,continental,0.972132843486594
+RST0087,Royal Verandah Mansarovar,north indian,3,3.5,3687,26.8479,75.85628,True,False,family friendly,"lunch, dinner",False,True,11:30 am - 11:30 pm,,north indian,0.946623753200971
+RST0088,Curry Terrace Hauz Khas,mexican,1,3.7,306,28.57887,77.10578,True,False,outdoor seating,dinner,True,True,05:00 pm - 12:00 am,,mexican,0.43827725852171445
+RST0089,Cedar Lounge Powai,mexican,1,3.6,1208,19.07814,72.84545,False,False,quick service,"breakfast, lunch, dinner",False,True,08:00 am - 11:00 pm,,mexican,0.718564221085881
+RST0090,Lotus Terrace Mansarovar,biryani,1,4.3,957,26.92712,75.83153,True,True,fine dining,"breakfast, brunch, lunch",True,True,07:30 am - 07:00 pm,,biryani,0.6709804869714728
+RST0091,Urban Junction Jayanagar,chinese,2,4.9,2617,12.89958,77.62618,True,True,cozy,"lunch, dinner",True,True,11:30 am - 11:30 pm,,chinese,0.8765523474133758
+RST0092,Coastal Garden Navrangpura,continental,2,3.7,2638,23.08089,72.54494,True,False,rooftop,"breakfast, lunch, dinner",True,True,08:00 am - 11:00 pm,,continental,0.8781860528654821
+RST0093,Olive Verandah Mansarovar,desserts,1,4.6,1803,26.84986,75.87163,True,False,romantic,dinner,True,True,05:00 pm - 12:00 am,,desserts,0.8004014968129216
+RST0094,Amber Kitchen Velachery,japanese,2,4.9,3769,13.07567,80.36397,True,False,cozy,"breakfast, lunch, dinner",True,True,08:00 am - 11:00 pm,,japanese,0.9511205069477875
+RST0095,Basil Verandah Colaba,continental,2,4.8,475,19.1832,72.886,True,False,outdoor seating,"breakfast, lunch, dinner",True,True,08:00 am - 11:00 pm,,continental,0.5279579940162983
+RST0096,Royal Grill Satellite,japanese,3,3.4,3407,22.9282,72.48118,True,False,casual dining,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,japanese,0.9304779332079538
+RST0097,Maple House Indiranagar,biryani,2,4.8,3394,12.89761,77.55881,True,False,lively,"breakfast, lunch, dinner",True,True,08:00 am - 11:00 pm,,biryani,0.9296964250055322
+RST0098,Saffron Table Kothrud,chinese,1,4.6,1882,18.44685,73.8547,False,False,quick service,"breakfast, lunch, dinner",False,False,08:00 am - 11:00 pm,,chinese,0.8091656620925013
+RST0099,Velvet Harbor Nungambakkam,japanese,3,4.3,4079,13.13757,80.22192,False,False,fine dining,dinner,True,False,05:00 pm - 12:00 am,,japanese,0.9672792688038936
+RST0100,Maple Canteen Rajouri Garden,chinese,2,4.6,2579,28.65124,77.10033,False,False,romantic,"breakfast, lunch, dinner",True,True,08:00 am - 11:00 pm,,chinese,0.873562526406568
+RST0101,Basil Canteen Malviya Nagar,cafe,3,3.4,3866,26.81937,75.81425,False,False,quick service,all day,True,True,10:00 am - 10:30 pm,,cafe,0.9563152303712414
+RST0102,Curry Canteen Whitefield,italian,3,4.8,4704,12.97095,77.66722,True,True,romantic,"lunch, dinner",True,True,11:30 am - 11:30 pm,,italian,0.9964241786833852
+RST0103,Olive Bistro Madhapur,desserts,2,3.9,2198,17.33953,78.48485,True,True,outdoor seating,"lunch, dinner",False,True,11:30 am - 11:30 pm,,desserts,0.8408886450186753
+RST0104,Copper Kitchen Salt Lake,chinese,2,4.9,2881,22.52739,88.31296,True,False,rooftop,dinner,True,True,05:00 pm - 12:00 am,,chinese,0.8961979448074737
+RST0105,Royal Grill New Town,mexican,2,4.4,3706,22.60436,88.43369,True,True,cafe,dinner,False,False,05:00 pm - 12:00 am,,mexican,0.9476745204037856
+RST0106,Basil Garden Salt Lake,north indian,3,3.8,1028,22.66346,88.25846,True,False,cafe,"lunch, dinner",True,True,11:30 am - 11:30 pm,,north indian,0.6856000889648353
+RST0107,Velvet Grill Koramangala,south indian,3,3.4,3064,13.04803,77.52899,True,False,quick service,dinner,False,False,05:00 pm - 12:00 am,,south indian,0.9087866312584205
+RST0108,Spice Lounge Jayanagar,north indian,2,3.7,2488,12.87924,77.61823,False,False,cafe,dinner,True,True,05:00 pm - 12:00 am,,north indian,0.866219824565334
+RST0109,Mint Table Whitefield,north indian,2,3.8,3612,12.97047,77.53902,True,False,romantic,"breakfast, lunch, dinner",False,False,08:00 am - 11:00 pm,,north indian,0.9424224471203323
+RST0110,Amber Table Viman Nagar,north indian,3,3.9,50,18.47386,73.90214,False,False,quick service,"breakfast, lunch, dinner",True,False,08:00 am - 11:00 pm,,north indian,0.0712232777529461
+RST0111,Amber Terrace Hauz Khas,japanese,2,3.8,35,28.51139,77.30967,True,False,cafe,dinner,True,True,05:00 pm - 12:00 am,,japanese,0.0
+RST0112,Saffron Pantry Adyar,continental,2,4.9,921,13.15937,80.32418,True,True,fine dining,dinner,True,True,05:00 pm - 12:00 am,,continental,0.663148212953811
+RST0113,Lotus House Hauz Khas,chinese,3,4.6,4279,28.58045,77.30316,True,False,cozy,all day,False,False,10:00 am - 10:30 pm,,chinese,0.9770650775310175
+RST0114,Velvet Garden Koramangala,south indian,1,4.1,427,12.92827,77.63086,False,False,casual dining,"lunch, dinner",False,False,11:30 am - 11:30 pm,,south indian,0.5062223968508102
+RST0115,Amber Kitchen Koregaon Park,south indian,2,3.4,4777,18.59424,73.89088,True,False,cafe,all day,True,False,10:00 am - 10:30 pm,,south indian,0.9995724765784014
+RST0116,Copper Garden Bandra,japanese,3,4.4,4558,19.11946,72.83153,False,False,lively,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,japanese,0.9899783256410891
+RST0117,Royal Social Salt Lake,desserts,2,4.4,4392,22.59085,88.41019,True,False,fine dining,dinner,True,False,05:00 pm - 12:00 am,,desserts,0.9823938086127211
+RST0118,Cedar Social Candolim,continental,2,4.6,380,15.28629,74.20564,True,False,family friendly,"lunch, dinner",True,False,11:30 am - 11:30 pm,,continental,0.48243599277102756
+RST0119,Lotus Grill Ballygunge,chinese,3,4.5,2998,22.54614,88.4272,True,True,lively,"breakfast, brunch, lunch",True,True,07:30 am - 07:00 pm,,chinese,0.904335278389629
+RST0120,Cedar House Vaishali Nagar,biryani,2,3.7,4435,26.83083,75.68167,False,False,lively,dinner,False,False,05:00 pm - 12:00 am,,biryani,0.9843856305131791
+RST0121,Cedar Lounge Baga,japanese,2,4.0,3541,15.30227,74.17372,False,False,outdoor seating,"breakfast, brunch, lunch",False,False,07:30 am - 07:00 pm,,japanese,0.938364063498941
+RST0122,Maple Lounge Vasco,north indian,2,3.5,1321,15.20612,74.05514,True,True,quick service,"breakfast, brunch, lunch",False,True,07:30 am - 07:00 pm,,north indian,0.736835343955452
+RST0123,Royal Pantry Koramangala,continental,2,4.7,408,13.03147,77.66687,False,False,romantic,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,continental,0.4969371621265757
+RST0124,Saffron Social Park Street,japanese,2,4.8,3703,22.5224,88.40874,False,False,casual dining,all day,True,True,10:00 am - 10:30 pm,,japanese,0.947508968341257
+RST0125,Coastal Verandah Madhapur,biryani,1,4.6,4144,17.37598,78.42689,False,False,rooftop,"breakfast, brunch, lunch",True,True,07:30 am - 07:00 pm,,biryani,0.9705113080217022
+RST0126,Velvet Lounge Andheri,north indian,1,4.0,2640,19.06812,72.88398,False,False,outdoor seating,dinner,True,True,05:00 pm - 12:00 am,,north indian,0.8783409652805153
+RST0127,Velvet Verandah Bodakdev,continental,2,4.2,2710,23.07742,72.56646,True,True,casual dining,"lunch, dinner",False,True,11:30 am - 11:30 pm,,continental,0.8836902637693628
+RST0128,Maple Junction Powai,chinese,1,3.8,1245,19.00889,72.89119,False,False,quick service,"breakfast, brunch, lunch",True,True,07:30 am - 07:00 pm,,chinese,0.7247283717307998
+RST0129,Copper Garden Mansarovar,north indian,2,4.4,4702,26.9052,75.779,True,False,outdoor seating,"lunch, dinner",True,False,11:30 am - 11:30 pm,,north indian,0.9963372380451434
+RST0130,Royal Pantry Park Street,mexican,2,3.9,162,22.47885,88.34724,False,False,cafe,"lunch, dinner",False,False,11:30 am - 11:30 pm,,mexican,0.30881870041450554
+RST0131,Copper Bistro Madhapur,north indian,2,4.3,3848,17.38663,78.37685,False,False,outdoor seating,"breakfast, lunch, dinner",True,True,08:00 am - 11:00 pm,,north indian,0.9553611802203787
+RST0132,Velvet Grill Nungambakkam,italian,2,3.7,3715,13.00135,80.22857,True,True,outdoor seating,all day,True,True,10:00 am - 10:30 pm,,italian,0.9481703739143261
+RST0133,Coastal Courtyard Saket,mexican,2,4.8,4580,28.63302,77.12717,False,False,lively,all day,True,True,10:00 am - 10:30 pm,,mexican,0.9909627162330652
+RST0134,Maple Garden Kothrud,chinese,3,4.2,1347,18.5846,73.92044,True,False,lively,"lunch, dinner",True,False,11:30 am - 11:30 pm,,chinese,0.740817937130288
+RST0135,Saffron Courtyard Salt Lake,italian,1,4.6,3282,22.6234,88.33148,False,False,outdoor seating,"lunch, dinner",True,True,11:30 am - 11:30 pm,,italian,0.9228367670114616
+RST0136,Basil Grill Jayanagar,mexican,2,4.2,2118,12.8763,77.52284,False,False,cozy,"lunch, dinner",True,False,11:30 am - 11:30 pm,,mexican,0.8333107745405532
+RST0137,Maple Kitchen Kothrud,cafe,2,4.2,3332,18.50972,73.96021,False,False,fine dining,all day,True,False,10:00 am - 10:30 pm,,cafe,0.925927581268243
+RST0138,Copper Terrace Rajouri Garden,cafe,3,3.5,233,28.68838,77.29322,True,False,fine dining,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,cafe,0.38275430400246757
+RST0139,Spice Verandah Vastrapur,continental,3,3.4,2939,22.93239,72.63653,True,True,cozy,all day,False,True,10:00 am - 10:30 pm,,continental,0.9002723131707209
+RST0140,Mint Courtyard New Town,south indian,1,4.4,2579,22.54915,88.25697,True,True,outdoor seating,"breakfast, brunch, lunch",True,True,07:30 am - 07:00 pm,,south indian,0.873562526406568
+RST0141,Mint Canteen Jayanagar,north indian,1,4.0,2526,13.07676,77.51139,False,False,lively,"breakfast, brunch, lunch",True,True,07:30 am - 07:00 pm,,north indian,0.869318131991518
+RST0142,Lotus Canteen C Scheme,south indian,2,4.6,335,26.84866,75.69715,True,True,cafe,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,south indian,0.45673471626335205
+RST0143,Lotus Bistro Vasco,north indian,2,4.2,2310,15.21793,74.11048,True,False,fine dining,"breakfast, lunch, dinner",True,False,08:00 am - 11:00 pm,,north indian,0.8510469421907391
+RST0144,Mint House Navrangpura,cafe,1,4.6,4018,22.96153,72.57697,False,False,cafe,"breakfast, lunch, dinner",True,False,08:00 am - 11:00 pm,,cafe,0.9641989421126816
+RST0145,Lotus Social Park Street,north indian,2,4.4,4009,22.66037,88.35497,False,False,romantic,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,north indian,0.9637405138717103
+RST0146,Cedar House Mansarovar,chinese,1,4.5,113,26.82462,75.84639,True,False,cafe,dinner,True,True,05:00 pm - 12:00 am,,chinese,0.23570495269680816
+RST0147,Mint Garden Vaishali Nagar,chinese,3,3.6,455,26.88301,75.72396,True,False,cozy,"breakfast, lunch, dinner",True,True,08:00 am - 11:00 pm,,chinese,0.5191804929439684
+RST0148,Copper House Whitefield,continental,2,4.0,1124,13.05734,77.61508,True,False,casual dining,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,continental,0.7038391914227214
+RST0149,Royal Courtyard Gachibowli,cafe,3,4.4,1954,17.40377,78.50237,False,False,cafe,"breakfast, lunch, dinner",True,False,08:00 am - 11:00 pm,,cafe,0.8168387223952447
+RST0150,Saffron Junction Gachibowli,chinese,2,4.0,4639,17.42332,78.40964,True,True,cafe,"lunch, dinner",True,False,11:30 am - 11:30 pm,,chinese,0.9935795133160604
+RST0151,Lotus Grill Bandra,cafe,1,4.6,3610,19.18515,72.8817,True,True,fine dining,"lunch, dinner",True,True,11:30 am - 11:30 pm,,cafe,0.9423092221019003
+RST0152,Maple Junction Candolim,cafe,2,4.5,4033,15.25146,74.0344,True,True,fine dining,dinner,False,False,05:00 pm - 12:00 am,,cafe,0.9649607126871911
+RST0153,Mint Verandah Colaba,south indian,2,3.7,94,19.07213,72.92383,True,False,romantic,"breakfast, lunch, dinner",True,True,08:00 am - 11:00 pm,,south indian,0.19842304254814538
+RST0154,Olive Lounge Powai,continental,3,3.5,3662,19.16916,72.9836,True,False,quick service,dinner,False,False,05:00 pm - 12:00 am,,continental,0.9452328868805243
+RST0155,Urban Verandah Park Street,cafe,3,4.7,2300,22.48071,88.31667,True,False,casual dining,"breakfast, lunch, dinner",True,False,08:00 am - 11:00 pm,,cafe,0.8501601915467024
+RST0156,Spice Kitchen Rajouri Garden,continental,3,3.6,2716,28.53726,77.27607,True,False,fine dining,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,continental,0.8841423296382237
+RST0157,Urban Table Kothrud,continental,1,4.9,2460,18.5979,73.76679,True,False,romantic,"breakfast, lunch, dinner",True,True,08:00 am - 11:00 pm,,continental,0.8639064412710311
+RST0158,Curry Verandah Baga,japanese,1,4.1,4527,15.24343,74.15191,False,False,casual dining,"lunch, dinner",True,False,11:30 am - 11:30 pm,,japanese,0.9885831368413676
+RST0159,Maple Bistro Jubilee Hills,south indian,3,4.7,3349,17.39553,78.46176,True,False,casual dining,"breakfast, brunch, lunch",False,True,07:30 am - 07:00 pm,,south indian,0.9269679050524922
+RST0160,Spice Pantry Panaji,japanese,2,4.8,4162,15.39581,74.10234,False,False,quick service,dinner,True,False,05:00 pm - 12:00 am,,japanese,0.9713973755624781
+RST0161,Royal Table Baga,italian,2,3.8,4240,15.27239,74.08456,False,False,cozy,all day,True,True,10:00 am - 10:30 pm,,italian,0.9751932440767503
+RST0162,Saffron House Malviya Nagar,chinese,2,4.5,2720,26.89366,75.89155,False,False,family friendly,"lunch, dinner",False,True,11:30 am - 11:30 pm,,chinese,0.8844431526098205
+RST0163,Spice Terrace Jayanagar,continental,2,3.9,908,12.86235,77.69004,False,False,family friendly,all day,False,True,10:00 am - 10:30 pm,,continental,0.660244508329295
+RST0164,Urban Junction Saket,chinese,3,3.8,2567,28.57268,77.11642,False,False,lively,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,chinese,0.8726092175561002
+RST0165,Saffron Grill Panaji,south indian,2,4.1,4692,15.3081,74.04847,False,False,family friendly,"breakfast, lunch, dinner",False,True,08:00 am - 11:00 pm,,south indian,0.9959019795196636
+RST0166,Basil House Andheri,north indian,2,4.7,2368,19.08292,72.92691,True,True,family friendly,"lunch, dinner",True,False,11:30 am - 11:30 pm,,north indian,0.8561156179098933
+RST0167,Olive House Mansarovar,continental,2,4.1,2053,27.00236,75.79948,False,False,outdoor seating,all day,False,True,10:00 am - 10:30 pm,,continental,0.8269400294336235
+RST0168,Mint Junction Viman Nagar,biryani,3,4.5,2385,18.54044,73.78904,False,False,rooftop,"breakfast, brunch, lunch",True,True,07:30 am - 07:00 pm,,biryani,0.8575777626998863
+RST0169,Mint Lounge Velachery,japanese,3,4.8,1097,13.16818,80.17625,False,False,lively,"breakfast, brunch, lunch",True,True,07:30 am - 07:00 pm,,japanese,0.6988717152912417
+RST0170,Lotus Garden Adyar,italian,2,3.8,3766,12.97345,80.31836,False,False,family friendly,dinner,True,False,05:00 pm - 12:00 am,,italian,0.950957722506607
+RST0171,Amber Grill Vasco,continental,1,4.0,1470,15.20954,74.13725,True,False,fine dining,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,continental,0.7586736007730466
+RST0172,Amber Verandah Gachibowli,mexican,2,4.7,873,17.34698,78.54106,False,False,romantic,dinner,True,False,05:00 pm - 12:00 am,,mexican,0.6522154867824794
+RST0173,Copper Table Candolim,italian,2,3.8,2856,15.27488,74.2254,True,True,quick service,"breakfast, lunch, dinner",False,True,08:00 am - 11:00 pm,,italian,0.8944164003614103
+RST0174,Amber Grill Vastrapur,japanese,3,3.4,483,23.0923,72.54648,True,False,fine dining,all day,True,False,10:00 am - 10:30 pm,,japanese,0.531366145877896
+RST0175,Coastal Canteen Baga,chinese,3,3.7,2427,15.37579,74.13408,True,True,rooftop,dinner,True,True,05:00 pm - 12:00 am,,chinese,0.8611459229812919
+RST0176,Cedar Canteen Saket,north indian,1,4.0,1930,28.69391,77.13864,True,False,rooftop,dinner,True,True,05:00 pm - 12:00 am,,north indian,0.8143128925072172
+RST0177,Maple Verandah Mansarovar,cafe,1,3.9,3485,26.85869,75.71227,True,False,romantic,"breakfast, brunch, lunch",True,False,07:30 am - 07:00 pm,,cafe,0.9351052793416209
+RST0178,Urban Pantry Saket,cafe,2,4.3,3109,28.6092,77.27563,True,True,casual dining,"breakfast, brunch, lunch",True,True,07:30 am - 07:00 pm,,cafe,0.9117670231324599
+RST0179,Urban Bistro Jubilee Hills,continental,3,4.2,1701,17.3817,78.48911,True,False,quick service,"breakfast, lunch, dinner",False,False,08:00 am - 11:00 pm,,continental,0.7885000169874081
+RST0180,Velvet House Bandra,mexican,2,3.9,63,19.02367,72.81255,True,True,fine dining,"breakfast, brunch, lunch",True,True,07:30 am - 07:00 pm,,mexican,0.11765297933090055
+RST0181,Urban Harbor Vastrapur,biryani,1,4.3,485,23.09628,72.5816,False,False,quick service,"lunch, dinner",False,True,11:30 am - 11:30 pm,,biryani,0.5322093816215495
+RST0182,Lotus Terrace Candolim,italian,2,4.6,3798,15.24942,74.16499,False,False,outdoor seating,dinner,True,False,05:00 pm - 12:00 am,,italian,0.9526874447153486
+RST0183,Velvet Canteen Panaji,north indian,2,4.2,1715,15.31979,74.20598,True,False,cozy,all day,True,True,10:00 am - 10:30 pm,,north indian,0.7901751470649956
+RST0184,Coastal Pantry Adyar,biryani,1,4.1,2954,13.12413,80.21395,False,False,cafe,dinner,False,True,05:00 pm - 12:00 am,,biryani,0.9013129483838804
+RST0185,Saffron Social Navrangpura,cafe,2,4.2,1893,22.97377,72.54734,True,True,lively,"lunch, dinner",False,True,11:30 am - 11:30 pm,,cafe,0.8103567314693801
+RST0186,Basil Junction Salt Lake,continental,2,3.4,171,22.51789,88.37114,True,False,family friendly,"breakfast, lunch, dinner",True,True,08:00 am - 11:00 pm,,continental,0.31980856526823087
+RST0187,Coastal Bistro Navrangpura,italian,3,3.5,2996,23.11868,72.46388,False,False,fine dining,"lunch, dinner",True,False,11:30 am - 11:30 pm,,italian,0.9041988645232863
+RST0188,Velvet Junction Madhapur,cafe,2,4.5,1448,17.36515,78.49981,True,True,outdoor seating,all day,False,False,10:00 am - 10:30 pm,,cafe,0.7555922710181228
+RST0189,Spice Harbor Salt Lake,japanese,2,4.5,4611,22.51144,88.35771,False,False,rooftop,"breakfast, lunch, dinner",True,False,08:00 am - 11:00 pm,,japanese,0.9923418176684383
+RST0190,Cedar Garden Viman Nagar,chinese,2,4.6,3664,18.41827,73.85005,True,False,lively,"breakfast, lunch, dinner",True,False,08:00 am - 11:00 pm,,chinese,0.9453445049935928
+RST0191,Curry Terrace Madhapur,continental,3,3.6,3102,17.39394,78.39956,False,False,quick service,all day,True,True,10:00 am - 10:30 pm,,continental,0.9113062501557625
+RST0192,Mint Terrace Adyar,chinese,3,4.8,2938,13.12684,80.37899,True,False,fine dining,dinner,True,True,05:00 pm - 12:00 am,,chinese,0.9002027488298343
+RST0193,Saffron Harbor Connaught Place,north indian,2,3.7,3711,28.6211,77.16866,True,True,fine dining,dinner,False,True,05:00 pm - 12:00 am,,north indian,0.9479501430065932
+RST0194,Urban Lounge Vastrapur,chinese,1,3.8,1898,23.12671,72.59099,True,False,rooftop,"breakfast, lunch, dinner",True,True,08:00 am - 11:00 pm,,chinese,0.8108958416631795
+RST0195,Curry Pantry Malviya Nagar,mexican,2,4.6,3809,26.87852,75.89474,True,True,lively,"breakfast, lunch, dinner",False,False,08:00 am - 11:00 pm,,mexican,0.9532786734512348
+RST0196,Copper Social Vasco,cafe,2,3.6,2654,15.23142,74.22139,True,False,rooftop,"breakfast, brunch, lunch",True,True,07:30 am - 07:00 pm,,cafe,0.8794220785589919
+RST0197,Amber Social Kothrud,italian,2,4.2,3281,18.52709,73.81811,True,False,fine dining,dinner,False,False,05:00 pm - 12:00 am,,italian,0.9227744716939762
+RST0198,Coastal Courtyard Whitefield,italian,2,4.0,365,12.87838,77.60709,True,False,romantic,"lunch, dinner",True,True,11:30 am - 11:30 pm,,italian,0.4742226647095317
+RST0199,Urban Canteen New Town,biryani,1,4.3,3124,22.61996,88.43182,True,False,lively,"breakfast, lunch, dinner",False,False,08:00 am - 11:00 pm,,biryani,0.9127509113725562
+RST0200,Coastal Bistro Malviya Nagar,italian,2,4.0,2900,26.95992,75.80248,True,True,outdoor seating,all day,True,True,10:00 am - 10:30 pm,,italian,0.89754161320203
