@@ -3,7 +3,7 @@ from typing import Literal
 
 from pydantic import BaseModel, Field, model_validator
 
-from ML.config import ALPHA, TOP_K
+from .config import ALPHA, TOP_K
 
 Method = Literal["average", "least_misery", "most_pleasure", "borda"]
 

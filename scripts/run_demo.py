@@ -1,10 +1,17 @@
-"""Run from the project root: python -m ML.run_demo"""
+"""Run from the project root: python scripts/run_demo.py  (or python -m scripts.run_demo)"""
+
+from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
 import pandas as pd
 
-from .explain import explain_all
-from .preprocessing import load_restaurants
-from .ranker import compare_methods, recommend_group
+from src.algorithms.explain import explain_all
+from src.algorithms.preprocessing import load_restaurants
+from src.algorithms.ranker import compare_methods, recommend_group
 
 
 def place_users_near_data(df, users):

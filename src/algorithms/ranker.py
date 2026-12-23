@@ -2,7 +2,7 @@
 import pandas as pd
 
 from .aggregation import AGGREGATORS
-from .config import ALPHA, TOP_K
+from ..config import ALPHA, TOP_K
 from .fairness import gap_fairness, jain_index, satisfaction
 from .matching import apply_hard_constraints
 from .scoring import score_matrix

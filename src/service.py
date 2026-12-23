@@ -1,8 +1,8 @@
 """Connects the ML engine to the API: runs a recommendation and shapes the JSON response."""
 import pandas as pd
 
-from ML.explain import explain_all
-from ML.ranker import recommend_group
+from .algorithms.explain import explain_all
+from .algorithms.ranker import recommend_group
 
 
 def _num(value):

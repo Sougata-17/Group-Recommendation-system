@@ -2,9 +2,8 @@
 import json
 import sqlite3
 from datetime import datetime, timezone
-from pathlib import Path
 
-DB_PATH = Path(__file__).resolve().parent / "hitharmony.db"
+from .config import DB_PATH
 
 
 def _now():
@@ -23,6 +22,7 @@ def get_conn():
 
 
 def init_db():
+    DB_PATH.parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(DB_PATH)
     conn.executescript("""
         CREATE TABLE IF NOT EXISTS groups (

@@ -2,7 +2,7 @@
 import pandas as pd
 
 
-def average(matrix)
+def average(matrix):
     return matrix.mean(axis=1)
 
 

@@ -1,7 +1,7 @@
 """HITHarmony Streamlit frontend.
 
-1. Start the API (project root):      uvicorn BACKEND.main:app --reload
-2. Start this app (project root):     streamlit run FRONTEND/app.py
+1. Start the API (project root):      uvicorn src.main:app --reload
+2. Start this app (project root):     streamlit run src/app.py
 """
 import pandas as pd
 import requests
@@ -30,7 +30,7 @@ def call_api(method, path, **kwargs):
         resp = requests.request(method, base_url() + path, timeout=30, **kwargs)
     except requests.exceptions.RequestException:
         st.error(f"Cannot reach the API at {base_url()}. Start it from the project root with:\n\n"
-                 "`uvicorn BACKEND.main:app --reload`")
+                 "`uvicorn src.main:app --reload`")
         return None
     if resp.status_code >= 400:
         try:
@@ -151,7 +151,7 @@ try:
     options = load_options(base_url())
 except requests.exceptions.RequestException:
     st.error(f"Cannot reach the API at {base_url()}. Start it from the project root with:\n\n"
-             "`uvicorn BACKEND.main:app --reload`")
+             "`uvicorn src.main:app --reload`")
     st.stop()
 
 st.subheader("1. Who is eating?")
