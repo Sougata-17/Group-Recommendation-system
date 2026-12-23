@@ -1,8 +1,8 @@
 strategy,avg_satisfaction,min_satisfaction,fairness,jain,pct_satisfied
-Random,0.638,0.558,0.82,0.985,0.203
-Top rated,0.643,0.546,0.79,0.981,0.308
-Average (no fairness),0.78,0.672,0.787,0.985,0.646
-Average + fairness,0.774,0.683,0.821,0.989,0.666
-Least Misery + fairness,0.71,0.683,0.937,0.998,0.389
-Most Pleasure + fairness,0.765,0.67,0.768,0.982,0.543
-Borda + fairness,0.767,0.682,0.828,0.989,0.635
+Random,0.635,0.553,0.818,0.984,0.203
+Top rated,0.641,0.546,0.796,0.982,0.298
+Average (no fairness),0.781,0.671,0.784,0.985,0.646
+Average + fairness,0.775,0.683,0.822,0.989,0.669
+Least Misery + fairness,0.711,0.682,0.936,0.998,0.378
+Most Pleasure + fairness,0.766,0.67,0.766,0.982,0.545
+Borda + fairness,0.765,0.683,0.832,0.99,0.632
